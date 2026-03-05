@@ -1,0 +1,163 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Courier New', monospace;
+}
+
+body{
+background:#050505;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+}
+
+.logo{
+color:#00f7ff;
+text-shadow:0 0 10px #00f7ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00f7ff;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:
+linear-gradient(#000000aa,#000000aa),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+background-size:cover;
+}
+
+.hero-content{
+max-width:600px;
+}
+
+.typing{
+font-size:50px;
+color:#00f7ff;
+text-shadow:0 0 20px #00f7ff;
+margin:10px 0;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:#00f7ff;
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* ABOUT */
+
+.about{
+padding:120px 10%;
+text-align:center;
+}
+
+.about h2{
+color:#00f7ff;
+margin-bottom:20px;
+}
+
+/* SKILLS */
+
+.skills{
+padding:100px 10%;
+text-align:center;
+}
+
+.skills h2{
+color:#00f7ff;
+}
+
+.skill-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+width:250px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00f7ff;
+}
+
+.card h3{
+color:#00f7ff;
+margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact{
+padding:100px 10%;
+text-align:center;
+}
+
+.contact h2{
+color:#00f7ff;
+margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
